@@ -1,0 +1,125 @@
+{
+  "projects": [
+    { "id": "website", "name": "Website", "url": "https://crii.me" },
+    { "id": "blog", "name": "Blog", "url": "https://blog.crii.me" },
+    { "id": "cdn", "name": "CDN", "url": "https://cdn.crii.me" },
+    { "id": "status", "name": "Status", "url": "https://status.crii.me" },
+    { "id": "link", "name": "Short Links", "url": "https://link.crii.me" },
+    { "id": "bio", "name": "Link in Bio", "url": "https://bio.crii.me" }
+  ],
+  "categories": ["Getting Started", "Guides", "Troubleshooting", "FAQ"],
+  "articles": [
+    {
+      "id": "blog-getting-started",
+      "title": "Getting started with the blog",
+      "project": "blog",
+      "category": "Getting Started",
+      "excerpt": "How the blog works, where posts live, and how they go live.",
+      "path": "articles/blog/getting-started.md",
+      "tags": ["blog", "jekyll", "github pages"]
+    },
+    {
+      "id": "blog-write-a-post",
+      "title": "How to write a blog post",
+      "project": "blog",
+      "category": "Guides",
+      "excerpt": "Step-by-step: naming, front matter, markdown, and pushing a post.",
+      "path": "articles/blog/write-a-post.md",
+      "tags": ["post", "markdown", "guide"]
+    },
+    {
+      "id": "cdn-add-files",
+      "title": "How to add files to the CDN",
+      "project": "cdn",
+      "category": "Guides",
+      "excerpt": "Upload images, CSS, JS and fonts to cdn.crii.me.",
+      "path": "articles/cdn/add-files.md",
+      "tags": ["cdn", "upload", "images"]
+    },
+    {
+      "id": "cdn-troubleshooting",
+      "title": "Why isn't my file loading from the CDN?",
+      "project": "cdn",
+      "category": "Troubleshooting",
+      "excerpt": "Common reasons a CDN file doesn't load, and how to fix them.",
+      "path": "articles/cdn/troubleshooting.md",
+      "tags": ["cdn", "cache", "404"]
+    },
+    {
+      "id": "status-how-it-works",
+      "title": "How the status page works",
+      "project": "status",
+      "category": "Guides",
+      "excerpt": "Automatic monitoring every 10 minutes, uptime bars and incidents.",
+      "path": "articles/status/how-it-works.md",
+      "tags": ["status", "monitoring", "uptime"]
+    },
+    {
+      "id": "status-report-incident",
+      "title": "How incidents are reported and closed",
+      "project": "status",
+      "category": "Guides",
+      "excerpt": "Outages open GitHub issues automatically and close them on recovery.",
+      "path": "articles/status/report-incident.md",
+      "tags": ["status", "incident", "issue"]
+    },
+    {
+      "id": "link-short-urls",
+      "title": "Using and adding short links",
+      "project": "link",
+      "category": "Guides",
+      "excerpt": "How link.crii.me works and how to add or edit a short link.",
+      "path": "articles/link/short-urls.md",
+      "tags": ["link", "short url", "redirect"]
+    },
+    {
+      "id": "website-blog-redirect",
+      "title": "The /blog/ page now redirects to blog.crii.me",
+      "project": "website",
+      "category": "FAQ",
+      "excerpt": "Why crii.me/blog redirects and how old links keep working.",
+      "path": "articles/website/blog-redirect.md",
+      "tags": ["website", "blog", "redirect"]
+    },
+    {
+      "id": "general-dns-records",
+      "title": "DNS records, explained",
+      "project": "website",
+      "category": "FAQ",
+      "excerpt": "What all those CNAME records do and where to add them.",
+      "path": "articles/general/dns-records.md",
+      "tags": ["dns", "namecheap", "cname"]
+    },
+    {
+      "id": "general-support-tickets",
+      "title": "How to open a support ticket",
+      "project": "website",
+      "category": "Getting Started",
+      "excerpt": "Submit a ticket, what to include, and how fast you'll hear back.",
+      "path": "articles/general/support-tickets.md",
+      "tags": ["support", "ticket", "issue"]
+    }
+  ],
+  "faq": [
+    {
+      "q": "Is the whole crii.me ecosystem free to host?",
+      "a": "Yes. All services (website, blog, CDN, status, links, bio, help) run on GitHub Pages with GitHub Actions — free tiers, no server costs. You only pay for the crii.me domain."
+    },
+    {
+      "q": "How long does it take for a change to go live?",
+      "a": "Pushing to any repo triggers a GitHub Pages rebuild that usually finishes in about a minute. DNS changes can take up to a few hours to propagate, and new HTTPS certificates can take a bit longer."
+    },
+    {
+      "q": "Why does my browser warn about the certificate on cdn/status/link/bio?",
+      "a": "GitHub issues the HTTPS certificate automatically within a few hours of the DNS record pointing to GitHub Pages. It resolves itself — the sites are online meanwhile."
+    },
+    {
+      "q": "Can I write on the blog without installing Ruby?",
+      "a": "Yes — you can edit markdown files directly on github.com (Edit button) and commit, or use GitHub Codespaces. Local preview just needs Ruby + Jekyll."
+    },
+    {
+      "q": "Where do support tickets go?",
+      "a": "Tickets are GitHub Issues in the help repo. Open issues are shown on this site and are discussed publicly."
+    }
+  ]
+}
