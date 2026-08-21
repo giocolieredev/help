@@ -1,0 +1,9 @@
+# ════════════════════════════════════════════
+# robots.txt — help.crii.me
+# ════════════════════════════════════════════
+
+User-agent: *
+Allow: /
+
+# ── Sitemaps ──────────────────────────────
+Sitemap: https://help.crii.me/sitemap.xml
